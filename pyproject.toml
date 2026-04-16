@@ -1,0 +1,13 @@
+[project]
+name = "hospital-supply-chain-analysis"
+version = "0.1.0"
+description = "Pipeline didatico: Kaggle Hospital Supply Chain -> PostgreSQL"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "kagglehub>=0.3.6",
+    "pandas>=2.2",
+    "sqlalchemy>=2.0",
+    "psycopg2-binary>=2.9",
+    "python-dotenv>=1.0",
+]
